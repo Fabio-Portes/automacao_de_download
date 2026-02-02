@@ -1,13 +1,3 @@
-'''import wget
-
-link = "https://disk.sample.cat/samples/csv/sample-1.csv"
-
-try: 
-    wget.download(link) 
-    
-except Exception as e:
-    print("Erro ao baixar:", e)'''
-
 import requests
 
 url = "https://disk.sample.cat/samples/csv/sample-1.csv"
